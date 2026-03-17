@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vigneshwar | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Animated Background */
+body{
+    height:100vh;
+    background: linear-gradient(-45deg, #667eea, #764ba2, #df8ef4, #ff99ac);
+    background-size:400% 400%;
+    animation: gradient 10s ease infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Main Card */
+.container{
+    width:85%;
+    max-width:1000px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+/* Header */
+header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+header h1{
+    font-size:40px;
+    letter-spacing:2px;
+}
+
+header p{
+    opacity:0.8;
+}
+
+/* Sections */
+.section{
+    margin:25px 0;
+}
+
+.section h2{
+    margin-bottom:10px;
+    border-bottom:2px solid #8931d6;
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+/* Skills */
+.skill{
+    margin:10px 0;
+}
+
+.progress{
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress div{
+    height:10px;
+    background:#d175f3;
+}
+
+/* Cards */
+.cards{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.card{
+    flex:1 1 200px;
+    background:white;
+    color:black;
+    padding:15px;
+    border-radius:15px;
+    transition:0.3s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    background:#75347f;
+    color:white;
+}
+
+/* Button */
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    background:#ac66bd;
+    color:rgb(28, 4, 35);
+    border:none;
+    font-weight: bold;
+    border-radius:25px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    color:#ac66bd;
+}
+button{
+    margin-top:20px;
+    margin-bottom: 20px;
+    padding:10px 25px;
+    border:none;
+    border-radius:15px;
+    background:#ac66bd;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ac66bd;
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    margin-top:20px;
+    font-size:14px;
+    opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1>Vigneshwar Reddy</h1>
+    <p>ECE Student | Creative Designer | Future Software Engineer</p>
+</header>
+
+<div class="section">
+    <h2>About Me</h2>
+    <p>Hello, I’m Vignesh, a first-year B.Tech student specializing in Electronics and Communication Engineering (ECE). I have a strong interest in electronics, communication systems, and software development.<br><br>
+
+As a beginner in engineering, I am actively learning programming languages, basic circuit design, and core ECE concepts. I enjoy exploring new technologies and working on practical projects that improve my technical and analytical skills.<br><br>
+
+My goal is to become a skilled engineer who can contribute to innovative and impactful technological solutions. </p>
+</div>
+
+<div class="section">
+    <h2>Skills</h2>
+
+    <div class="skill">
+        <button onclick="enterHTML()">HTML && CSS</button>
+        <div class="progress"><div style="width:90%"></div></div>
+    </div>
+
+    <div class="skill">
+        <button onclick="enterJS()">JavaScript</button>
+        <div class="progress"><div style="width:85%"></div></div>
+    </div>
+</div>
+<div class="section">
+    <h2>Contact</h2><br>
+    <button class="btn">Hire Me</button>
+</div>
+<script>
+function enterHTML(){
+    window.location.href="html.html";
+}
+
+function enterJS(){
+    window.location.href="javascript.html";
+}
+</script>
+<footer>
+    © 2026 | Designed by Vignesh
+</footer>
+
+</div>
+
+</body>
+</html>

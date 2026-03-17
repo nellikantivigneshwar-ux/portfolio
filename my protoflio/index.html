@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome | Vignesh</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#df9eff,#ddb2f0,#ffe6f2);
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    background:white;
+    padding:40px;
+    border-radius:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+figure img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:6px solid #ba6ee0;
+    object-fit:cover;
+    margin-bottom:15px;
+}
+
+h1{
+    color:#d491f3;
+    font-size:32px;
+}
+
+p{
+    margin-top:10px;
+    color:#555;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    background:#ac55e6;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2f0743;
+    transform:scale(1.05);
+}
+
+footer{
+    margin-top:20px;
+    font-size:12px;
+    color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+    <header>
+        <figure>
+            <img src="image.png" alt="Vignesh">
+            <figcaption><small>Future Software Engineer </small></figcaption>
+        </figure>
+    </header>
+
+    <section class="hero">
+    <div class="intro-card">
+        <h1>Welcome to <span>My World</span></h1>
+        <p class="tagline">Dream • Design • Develop</p>
+        <hr>
+
+        <p>Hello! I'm <strong>Vigneshwar Reddy</strong></p>
+        <p>Coding journey started in <time datetime="2025">2025</time></p>
+        <p class="quote">“I design with creativity & code with confidence.”</p>
+
+        <button onclick="enterSite()">Explore Portfolio →</button>
+    </div>
+</section>
+
+    <audio autoplay loop>
+        <source src="music.mp3" type="audio/mp3">
+    </audio>
+
+    <footer>
+        © 2026 | Designed by Vignesh
+    </footer>
+
+</main>
+
+<script>
+function enterSite(){
+    window.location.href="portfolio.html";
+}
+</script>
+
+</body>
+</html>
